@@ -1,0 +1,31 @@
+# BizAutomate Configuration
+# ━━━━━━━━━━━━━━━━━━━━━━━━━
+# All settings here override the built-in defaults.
+# Environment variables (BIZAUTOMATE_*) take precedence over this file.
+
+reports:
+  company_name: "Acme Corporation"
+  formats:
+    - excel
+    - html
+
+data_pipeline:
+  batch_size: 1000
+  anomaly_threshold: 2.5
+  missing_value_strategy: mean
+
+file_processing:
+  archive_after_days: 7
+  enable_deduplication: true
+  max_file_size_mb: 100
+
+monitoring:
+  cpu_alert_threshold: 85.0
+  memory_alert_threshold: 80.0
+  disk_alert_threshold: 90.0
+
+scheduler:
+  file_processing_interval_hours: 6
+  data_pipeline_interval_hours: 1
+  report_interval_hours: 24
+  monitor_interval_minutes: 30

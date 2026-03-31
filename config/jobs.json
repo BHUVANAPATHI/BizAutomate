@@ -1,0 +1,31 @@
+{
+  "batch_name": "Nightly Full Pipeline",
+  "on_failure": "continue",
+  "jobs": [
+    {
+      "task": "files",
+      "label": "File Processing & Archival",
+      "params": {}
+    },
+    {
+      "task": "sales",
+      "label": "Sales Data Pipeline",
+      "params": {}
+    },
+    {
+      "task": "report",
+      "label": "Business Report Generation",
+      "params": {}
+    },
+    {
+      "task": "monitor",
+      "label": "System Health Check",
+      "params": {}
+    },
+    {
+      "task": "email",
+      "label": "Daily Digest Compilation",
+      "params": {}
+    }
+  ]
+}
